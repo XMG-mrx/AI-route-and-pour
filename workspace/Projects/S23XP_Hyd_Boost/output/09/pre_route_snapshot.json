@@ -1,0 +1,1358 @@
+{
+  "pcb": "Projects\\S23XP_Hyd_Boost\\S23XP_Hyd_Boost.kicad_pcb",
+  "counts": {
+    "footprints": 23,
+    "segments": 0,
+    "vias": 0,
+    "zones": 0,
+    "nets": 8
+  },
+  "layers": [
+    "F.SilkS",
+    "F.Paste",
+    "F.Mask",
+    "F.Cu",
+    "dielectric 1",
+    "In1.Cu",
+    "dielectric 2",
+    "In2.Cu",
+    "dielectric 3",
+    "B.Cu",
+    "B.Mask",
+    "B.Paste",
+    "B.SilkS",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "Dwgs.User",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "User.1",
+    "User.1",
+    "User.1",
+    "User.1",
+    "User.1",
+    "User.1",
+    "User.1",
+    "User.1",
+    "User.1",
+    "User.1",
+    "User.1",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.CrtYd",
+    "F.CrtYd",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "User.1",
+    "User.1",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.CrtYd",
+    "F.CrtYd",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "F.Cu",
+    "F.SilkS",
+    "F.Fab",
+    "F.Fab",
+    "F.Fab",
+    "F.SilkS",
+    "F.SilkS",
+    "F.SilkS",
+    "F.CrtYd",
+    "F.Fab",
+    "F.Fab",
+    "Edge.Cuts",
+    "Margin"
+  ],
+  "board_outline_bbox": {
+    "min_x": 96.0,
+    "max_x": 132.5,
+    "min_y": 50.5,
+    "max_y": 74.0,
+    "width": 36.5,
+    "height": 23.5
+  },
+  "net_pad_counts": {
+    "GNDREF": 15,
+    "VDD_BOOST": 11,
+    "VDDIN": 7,
+    "Net-(D2-A)": 5,
+    "Net-(U2-EN)": 4,
+    "Net-(U2-FB)": 4,
+    "Net-(C10-Pad1)": 2,
+    "Net-(R4-Pad2)": 2
+  },
+  "footprints": [
+    {
+      "ref": "C11",
+      "value": "4.7uF/50V",
+      "at": {
+        "x": 107.0,
+        "y": 57.45,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "",
+          "local": {
+            "x": -0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 107.0,
+            "y": 56.5,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 107.0,
+            "y": 58.4,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "R3",
+      "value": "49.9K",
+      "at": {
+        "x": 127.0,
+        "y": 61.0,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "Net-(U2-EN)",
+          "pinfunction": "",
+          "local": {
+            "x": -0.51,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 127.0,
+            "y": 60.49,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.51,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 127.0,
+            "y": 61.51,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "R2",
+      "value": "100k",
+      "at": {
+        "x": 127.51,
+        "y": 62.6,
+        "rot": 180.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDDIN",
+          "pinfunction": "",
+          "local": {
+            "x": -0.51,
+            "y": 0.0,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 128.02,
+            "y": 62.6,
+            "rot": 360.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "Net-(U2-EN)",
+          "pinfunction": "",
+          "local": {
+            "x": 0.51,
+            "y": 0.0,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 127.0,
+            "y": 62.6,
+            "rot": 360.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C6",
+      "value": "4.7uF/50V",
+      "at": {
+        "x": 109.0,
+        "y": 57.45,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "",
+          "local": {
+            "x": -0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 109.0,
+            "y": 56.5,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 109.0,
+            "y": 58.4,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C4",
+      "value": "100nF/50V",
+      "at": {
+        "x": 125.5,
+        "y": 61.715,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "Net-(U2-EN)",
+          "pinfunction": "",
+          "local": {
+            "x": -0.775,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 125.5,
+            "y": 60.94,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.775,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 125.5,
+            "y": 62.49,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C5",
+      "value": "10pF/50V",
+      "at": {
+        "x": 125.0,
+        "y": 58.5,
+        "rot": 180.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "",
+          "local": {
+            "x": -0.48,
+            "y": 0.0,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 125.48,
+            "y": 58.5,
+            "rot": 360.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "Net-(U2-FB)",
+          "pinfunction": "",
+          "local": {
+            "x": 0.48,
+            "y": 0.0,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 124.52,
+            "y": 58.5,
+            "rot": 360.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C7",
+      "value": "4.7uF/50V",
+      "at": {
+        "x": 113.0,
+        "y": 57.55,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "",
+          "local": {
+            "x": -0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 113.0,
+            "y": 56.6,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 113.0,
+            "y": 58.5,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "R6",
+      "value": "4.7K_1%",
+      "at": {
+        "x": 123.5,
+        "y": 59.11,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "Net-(U2-FB)",
+          "pinfunction": "",
+          "local": {
+            "x": -0.51,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 123.5,
+            "y": 58.6,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.51,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 123.5,
+            "y": 59.62,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "U2",
+      "value": "~",
+      "at": {
+        "x": 121.5,
+        "y": 62.6,
+        "rot": 180.0
+      },
+      "pads": [
+        {
+          "pad": "2",
+          "net": "Net-(U2-FB)",
+          "pinfunction": "FB_2",
+          "local": {
+            "x": -0.5,
+            "y": 1.4115,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 122.0,
+            "y": 61.1885,
+            "rot": 360.0
+          }
+        },
+        {
+          "pad": "4",
+          "net": "Net-(D2-A)",
+          "pinfunction": "LX_4",
+          "local": {
+            "x": 0.5,
+            "y": 1.4115,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 121.0,
+            "y": 61.1885,
+            "rot": 360.0
+          }
+        },
+        {
+          "pad": "5",
+          "net": "Net-(D2-A)",
+          "pinfunction": "LX_5",
+          "local": {
+            "x": 1.0,
+            "y": 1.4115,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 120.5,
+            "y": 61.1885,
+            "rot": 360.0
+          }
+        },
+        {
+          "pad": "7",
+          "net": "VDDIN",
+          "pinfunction": "IN_7",
+          "local": {
+            "x": 0.5,
+            "y": -1.4115,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 121.0,
+            "y": 64.0115,
+            "rot": 360.0
+          }
+        },
+        {
+          "pad": "9",
+          "net": "Net-(U2-EN)",
+          "pinfunction": "EN_9",
+          "local": {
+            "x": -0.5,
+            "y": -1.4115,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 122.0,
+            "y": 64.0115,
+            "rot": 360.0
+          }
+        },
+        {
+          "pad": "11",
+          "net": "GNDREF",
+          "pinfunction": "EPAD_11",
+          "local": {
+            "x": 0.0,
+            "y": 0.0,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 121.5,
+            "y": 62.6,
+            "rot": 360.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "R1",
+      "value": "1.8",
+      "at": {
+        "x": 108.0,
+        "y": 63.9625,
+        "rot": -90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "Net-(D2-A)",
+          "pinfunction": "",
+          "local": {
+            "x": -2.9625,
+            "y": 0.0,
+            "rot": 270.0
+          },
+          "abs": {
+            "x": 108.0,
+            "y": 66.925,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "Net-(C10-Pad1)",
+          "pinfunction": "",
+          "local": {
+            "x": 2.9625,
+            "y": 0.0,
+            "rot": 270.0
+          },
+          "abs": {
+            "x": 108.0,
+            "y": 61.0,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C8",
+      "value": "100nF/50V",
+      "at": {
+        "x": 115.0,
+        "y": 57.275,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "",
+          "local": {
+            "x": -0.775,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 115.0,
+            "y": 56.5,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.775,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 115.0,
+            "y": 58.05,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C1",
+      "value": "4.7uF/50V",
+      "at": {
+        "x": 105.0,
+        "y": 65.95,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDDIN",
+          "pinfunction": "",
+          "local": {
+            "x": -0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 105.0,
+            "y": 65.0,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 105.0,
+            "y": 66.9,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C2",
+      "value": "4.7uF/50V",
+      "at": {
+        "x": 122.5,
+        "y": 66.95,
+        "rot": -90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDDIN",
+          "pinfunction": "",
+          "local": {
+            "x": -0.95,
+            "y": 0.0,
+            "rot": 270.0
+          },
+          "abs": {
+            "x": 122.5,
+            "y": 67.9,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.95,
+            "y": 0.0,
+            "rot": 270.0
+          },
+          "abs": {
+            "x": 122.5,
+            "y": 66.0,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "D1",
+      "value": "MBR0540",
+      "at": {
+        "x": 101.0,
+        "y": 64.85,
+        "rot": -90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "K_1",
+          "local": {
+            "x": -1.65,
+            "y": 0.0,
+            "rot": 270.0
+          },
+          "abs": {
+            "x": 101.0,
+            "y": 66.5,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "VDDIN",
+          "pinfunction": "A_2",
+          "local": {
+            "x": 1.65,
+            "y": 0.0,
+            "rot": 270.0
+          },
+          "abs": {
+            "x": 101.0,
+            "y": 63.2,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "R7",
+      "value": "10K",
+      "at": {
+        "x": 104.5,
+        "y": 57.9625,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "",
+          "local": {
+            "x": -1.4625,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 104.5,
+            "y": 56.5,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 1.4625,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 104.5,
+            "y": 59.425,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C3",
+      "value": "100nF/50V",
+      "at": {
+        "x": 103.0,
+        "y": 66.125,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDDIN",
+          "pinfunction": "",
+          "local": {
+            "x": -0.775,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 103.0,
+            "y": 65.35,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.775,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 103.0,
+            "y": 66.9,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "L1",
+      "value": "10uH",
+      "at": {
+        "x": 114.5,
+        "y": 64.5,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDDIN",
+          "pinfunction": "1_1",
+          "local": {
+            "x": -3.0,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 114.5,
+            "y": 61.5,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "Net-(D2-A)",
+          "pinfunction": "2_2",
+          "local": {
+            "x": 3.0,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 114.5,
+            "y": 67.5,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "D2",
+      "value": "MBR230LSFT1G",
+      "at": {
+        "x": 118.5,
+        "y": 58.48,
+        "rot": 0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "K_1",
+          "local": {
+            "x": -1.65,
+            "y": 0.0,
+            "rot": 0
+          },
+          "abs": {
+            "x": 116.85,
+            "y": 58.48,
+            "rot": 0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "Net-(D2-A)",
+          "pinfunction": "A_2",
+          "local": {
+            "x": 1.65,
+            "y": 0.0,
+            "rot": 0
+          },
+          "abs": {
+            "x": 120.15,
+            "y": 58.48,
+            "rot": 0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "R5",
+      "value": "180K_1%",
+      "at": {
+        "x": 125.01,
+        "y": 59.5,
+        "rot": 180.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "Net-(R4-Pad2)",
+          "pinfunction": "",
+          "local": {
+            "x": -0.51,
+            "y": 0.0,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 125.52,
+            "y": 59.5,
+            "rot": 360.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "Net-(U2-FB)",
+          "pinfunction": "",
+          "local": {
+            "x": 0.51,
+            "y": 0.0,
+            "rot": 180.0
+          },
+          "abs": {
+            "x": 124.5,
+            "y": 59.5,
+            "rot": 360.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "R8",
+      "value": "10K",
+      "at": {
+        "x": 102.0,
+        "y": 57.9625,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "",
+          "local": {
+            "x": -1.4625,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 102.0,
+            "y": 56.5,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 1.4625,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 102.0,
+            "y": 59.425,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "R4",
+      "value": "15K_1",
+      "at": {
+        "x": 126.5,
+        "y": 59.0,
+        "rot": -90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "",
+          "local": {
+            "x": -0.48,
+            "y": 0.0,
+            "rot": 270.0
+          },
+          "abs": {
+            "x": 126.5,
+            "y": 59.48,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "Net-(R4-Pad2)",
+          "pinfunction": "",
+          "local": {
+            "x": 0.48,
+            "y": 0.0,
+            "rot": 270.0
+          },
+          "abs": {
+            "x": 126.5,
+            "y": 58.52,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C9",
+      "value": "4.7uF/50V",
+      "at": {
+        "x": 111.0,
+        "y": 57.45,
+        "rot": 90.0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "VDD_BOOST",
+          "pinfunction": "",
+          "local": {
+            "x": -0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 111.0,
+            "y": 56.5,
+            "rot": 180.0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.95,
+            "y": 0.0,
+            "rot": 90.0
+          },
+          "abs": {
+            "x": 111.0,
+            "y": 58.4,
+            "rot": 180.0
+          }
+        }
+      ]
+    },
+    {
+      "ref": "C10",
+      "value": "1nF/50V",
+      "at": {
+        "x": 108.5,
+        "y": 68.75,
+        "rot": 0
+      },
+      "pads": [
+        {
+          "pad": "1",
+          "net": "Net-(C10-Pad1)",
+          "pinfunction": "",
+          "local": {
+            "x": -0.48,
+            "y": 0.0,
+            "rot": 0
+          },
+          "abs": {
+            "x": 108.02,
+            "y": 68.75,
+            "rot": 0
+          }
+        },
+        {
+          "pad": "2",
+          "net": "GNDREF",
+          "pinfunction": "",
+          "local": {
+            "x": 0.48,
+            "y": 0.0,
+            "rot": 0
+          },
+          "abs": {
+            "x": 108.98,
+            "y": 68.75,
+            "rot": 0
+          }
+        }
+      ]
+    }
+  ]
+}

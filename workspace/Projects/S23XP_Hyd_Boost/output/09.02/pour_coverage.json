@@ -1,0 +1,219 @@
+{
+  "pcb": "Projects/S23XP_Hyd_Boost/S23XP_Hyd_Boost.kicad_pcb",
+  "nets": {
+    "VDDIN": [
+      {
+        "ref": "R2",
+        "pad": "1",
+        "pos_mm": {
+          "x": 128.02,
+          "y": 62.6
+        },
+        "covered": false
+      },
+      {
+        "ref": "U2",
+        "pad": "7",
+        "pos_mm": {
+          "x": 121.0,
+          "y": 64.0115
+        },
+        "covered": true
+      },
+      {
+        "ref": "C1",
+        "pad": "1",
+        "pos_mm": {
+          "x": 105.0,
+          "y": 66.9
+        },
+        "covered": true
+      },
+      {
+        "ref": "C2",
+        "pad": "1",
+        "pos_mm": {
+          "x": 122.5,
+          "y": 66.0
+        },
+        "covered": true
+      },
+      {
+        "ref": "D1",
+        "pad": "2",
+        "pos_mm": {
+          "x": 101.0,
+          "y": 66.5
+        },
+        "covered": true
+      },
+      {
+        "ref": "C3",
+        "pad": "1",
+        "pos_mm": {
+          "x": 103.0,
+          "y": 66.9
+        },
+        "covered": true
+      },
+      {
+        "ref": "L1",
+        "pad": "1",
+        "pos_mm": {
+          "x": 114.5,
+          "y": 67.5
+        },
+        "covered": true
+      }
+    ],
+    "VDD_BOOST": [
+      {
+        "ref": "C11",
+        "pad": "1",
+        "pos_mm": {
+          "x": 107.0,
+          "y": 58.4
+        },
+        "covered": true
+      },
+      {
+        "ref": "C6",
+        "pad": "1",
+        "pos_mm": {
+          "x": 109.0,
+          "y": 58.4
+        },
+        "covered": true
+      },
+      {
+        "ref": "C5",
+        "pad": "1",
+        "pos_mm": {
+          "x": 125.48,
+          "y": 58.5
+        },
+        "covered": false
+      },
+      {
+        "ref": "C7",
+        "pad": "1",
+        "pos_mm": {
+          "x": 113.0,
+          "y": 58.5
+        },
+        "covered": true
+      },
+      {
+        "ref": "C8",
+        "pad": "1",
+        "pos_mm": {
+          "x": 115.0,
+          "y": 58.05
+        },
+        "covered": true
+      },
+      {
+        "ref": "D1",
+        "pad": "1",
+        "pos_mm": {
+          "x": 101.0,
+          "y": 63.2
+        },
+        "covered": false
+      },
+      {
+        "ref": "R7",
+        "pad": "1",
+        "pos_mm": {
+          "x": 104.5,
+          "y": 59.425
+        },
+        "covered": false
+      },
+      {
+        "ref": "D2",
+        "pad": "1",
+        "pos_mm": {
+          "x": 116.85,
+          "y": 58.48
+        },
+        "covered": true
+      },
+      {
+        "ref": "R8",
+        "pad": "1",
+        "pos_mm": {
+          "x": 102.0,
+          "y": 59.425
+        },
+        "covered": false
+      },
+      {
+        "ref": "R4",
+        "pad": "1",
+        "pos_mm": {
+          "x": 126.5,
+          "y": 58.52
+        },
+        "covered": false
+      },
+      {
+        "ref": "C9",
+        "pad": "1",
+        "pos_mm": {
+          "x": 111.0,
+          "y": 58.4
+        },
+        "covered": true
+      }
+    ],
+    "Net-(D2-A)": [
+      {
+        "ref": "U2",
+        "pad": "4",
+        "pos_mm": {
+          "x": 121.0,
+          "y": 61.1885
+        },
+        "covered": true
+      },
+      {
+        "ref": "U2",
+        "pad": "5",
+        "pos_mm": {
+          "x": 120.5,
+          "y": 61.1885
+        },
+        "covered": true
+      },
+      {
+        "ref": "R1",
+        "pad": "1",
+        "pos_mm": {
+          "x": 108.0,
+          "y": 61.0
+        },
+        "covered": false
+      },
+      {
+        "ref": "L1",
+        "pad": "2",
+        "pos_mm": {
+          "x": 114.5,
+          "y": 61.5
+        },
+        "covered": false
+      },
+      {
+        "ref": "D2",
+        "pad": "2",
+        "pos_mm": {
+          "x": 120.15,
+          "y": 58.48
+        },
+        "covered": true
+      }
+    ]
+  },
+  "ok_all_target_pads_covered": false
+}

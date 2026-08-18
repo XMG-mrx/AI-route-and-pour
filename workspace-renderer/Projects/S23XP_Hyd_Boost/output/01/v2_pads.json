@@ -1,0 +1,633 @@
+{
+  "GNDREF": [
+    {
+      "ref": "C11",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 107.0,
+      "y": 58.4,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R3",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 127.0,
+      "y": 61.51,
+      "w": 0.54,
+      "h": 0.64,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C6",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 109.0,
+      "y": 58.4,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C4",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 125.5,
+      "y": 62.49,
+      "w": 0.9,
+      "h": 0.95,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C7",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 113.0,
+      "y": 58.5,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R6",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 123.5,
+      "y": 59.62,
+      "w": 0.54,
+      "h": 0.64,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "U2",
+      "pad": "11",
+      "pinfunc": "EPAD_11",
+      "x": 121.5,
+      "y": 62.6,
+      "w": 2.0,
+      "h": 1.2,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C8",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 115.0,
+      "y": 58.05,
+      "w": 0.9,
+      "h": 0.95,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C1",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 105.0,
+      "y": 66.9,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C2",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 122.5,
+      "y": 66.0,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R7",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 104.5,
+      "y": 59.425,
+      "w": 1.125,
+      "h": 1.75,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C3",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 103.0,
+      "y": 66.9,
+      "w": 0.9,
+      "h": 0.95,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R8",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 102.0,
+      "y": 59.425,
+      "w": 1.125,
+      "h": 1.75,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C9",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 111.0,
+      "y": 58.4,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C10",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 108.98,
+      "y": 68.75,
+      "w": 0.56,
+      "h": 0.62,
+      "net": "GNDREF",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "VDD_BOOST": [
+    {
+      "ref": "C11",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 107.0,
+      "y": 56.5,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C6",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 109.0,
+      "y": 56.5,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C5",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 125.48,
+      "y": 58.5,
+      "w": 0.56,
+      "h": 0.62,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C7",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 113.0,
+      "y": 56.6,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C8",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 115.0,
+      "y": 56.5,
+      "w": 0.9,
+      "h": 0.95,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "D1",
+      "pad": "1",
+      "pinfunc": "K_1",
+      "x": 101.0,
+      "y": 66.5,
+      "w": 0.9,
+      "h": 1.2,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R7",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 104.5,
+      "y": 56.5,
+      "w": 1.125,
+      "h": 1.75,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "D2",
+      "pad": "1",
+      "pinfunc": "K_1",
+      "x": 116.85,
+      "y": 58.48,
+      "w": 0.9,
+      "h": 1.2,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R8",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 102.0,
+      "y": 56.5,
+      "w": 1.125,
+      "h": 1.75,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R4",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 126.5,
+      "y": 59.48,
+      "w": 0.56,
+      "h": 0.62,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C9",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 111.0,
+      "y": 56.5,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "VDD_BOOST",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "VDDIN": [
+    {
+      "ref": "R2",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 128.02,
+      "y": 62.6,
+      "w": 0.54,
+      "h": 0.64,
+      "net": "VDDIN",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "U2",
+      "pad": "7",
+      "pinfunc": "IN_7",
+      "x": 121.0,
+      "y": 64.0115,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "VDDIN",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C1",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 105.0,
+      "y": 65.0,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "VDDIN",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C2",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 122.5,
+      "y": 67.9,
+      "w": 1.0,
+      "h": 1.45,
+      "net": "VDDIN",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "D1",
+      "pad": "2",
+      "pinfunc": "A_2",
+      "x": 101.0,
+      "y": 63.2,
+      "w": 0.9,
+      "h": 1.2,
+      "net": "VDDIN",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C3",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 103.0,
+      "y": 65.35,
+      "w": 0.9,
+      "h": 0.95,
+      "net": "VDDIN",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "L1",
+      "pad": "1",
+      "pinfunc": "1_1",
+      "x": 114.5,
+      "y": 61.5,
+      "w": 2.35,
+      "h": 3.5,
+      "net": "VDDIN",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "Net-(D2-A)": [
+    {
+      "ref": "U2",
+      "pad": "4",
+      "pinfunc": "LX_4",
+      "x": 121.0,
+      "y": 61.1885,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "Net-(D2-A)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "U2",
+      "pad": "5",
+      "pinfunc": "LX_5",
+      "x": 120.5,
+      "y": 61.1885,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "Net-(D2-A)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R1",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 108.0,
+      "y": 66.925,
+      "w": 1.225,
+      "h": 3.35,
+      "net": "Net-(D2-A)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "L1",
+      "pad": "2",
+      "pinfunc": "2_2",
+      "x": 114.5,
+      "y": 67.5,
+      "w": 2.35,
+      "h": 3.5,
+      "net": "Net-(D2-A)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "D2",
+      "pad": "2",
+      "pinfunc": "A_2",
+      "x": 120.15,
+      "y": 58.48,
+      "w": 0.9,
+      "h": 1.2,
+      "net": "Net-(D2-A)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "Net-(U2-EN)": [
+    {
+      "ref": "R3",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 127.0,
+      "y": 60.49,
+      "w": 0.54,
+      "h": 0.64,
+      "net": "Net-(U2-EN)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R2",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 127.0,
+      "y": 62.6,
+      "w": 0.54,
+      "h": 0.64,
+      "net": "Net-(U2-EN)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C4",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 125.5,
+      "y": 60.94,
+      "w": 0.9,
+      "h": 0.95,
+      "net": "Net-(U2-EN)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "U2",
+      "pad": "9",
+      "pinfunc": "EN_9",
+      "x": 122.0,
+      "y": 64.0115,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "Net-(U2-EN)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "Net-(U2-FB)": [
+    {
+      "ref": "C5",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 124.52,
+      "y": 58.5,
+      "w": 0.56,
+      "h": 0.62,
+      "net": "Net-(U2-FB)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R6",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 123.5,
+      "y": 58.6,
+      "w": 0.54,
+      "h": 0.64,
+      "net": "Net-(U2-FB)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "U2",
+      "pad": "2",
+      "pinfunc": "FB_2",
+      "x": 122.0,
+      "y": 61.1885,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "Net-(U2-FB)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R5",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 124.5,
+      "y": 59.5,
+      "w": 0.54,
+      "h": 0.64,
+      "net": "Net-(U2-FB)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "Net-(C10-Pad1)": [
+    {
+      "ref": "R1",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 108.0,
+      "y": 61.0,
+      "w": 1.225,
+      "h": 3.35,
+      "net": "Net-(C10-Pad1)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "C10",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 108.02,
+      "y": 68.75,
+      "w": 0.56,
+      "h": 0.62,
+      "net": "Net-(C10-Pad1)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "Net-(R4-Pad2)": [
+    {
+      "ref": "R5",
+      "pad": "1",
+      "pinfunc": "",
+      "x": 125.52,
+      "y": 59.5,
+      "w": 0.54,
+      "h": 0.64,
+      "net": "Net-(R4-Pad2)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    },
+    {
+      "ref": "R4",
+      "pad": "2",
+      "pinfunc": "",
+      "x": 126.5,
+      "y": 58.52,
+      "w": 0.56,
+      "h": 0.62,
+      "net": "Net-(R4-Pad2)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "unconnected-(U2-NC-Pad1)": [
+    {
+      "ref": "U2",
+      "pad": "1",
+      "pinfunc": "NC_1",
+      "x": 122.5,
+      "y": 61.1885,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "unconnected-(U2-NC-Pad1)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "unconnected-(U2-NC-Pad3)": [
+    {
+      "ref": "U2",
+      "pad": "3",
+      "pinfunc": "NC_3",
+      "x": 121.5,
+      "y": 61.1885,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "unconnected-(U2-NC-Pad3)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "unconnected-(U2-NC-Pad6)": [
+    {
+      "ref": "U2",
+      "pad": "6",
+      "pinfunc": "NC_6",
+      "x": 120.5,
+      "y": 64.0115,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "unconnected-(U2-NC-Pad6)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "unconnected-(U2-NC-Pad8)": [
+    {
+      "ref": "U2",
+      "pad": "8",
+      "pinfunc": "NC_8",
+      "x": 121.5,
+      "y": 64.0115,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "unconnected-(U2-NC-Pad8)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ],
+  "unconnected-(U2-NC-Pad10)": [
+    {
+      "ref": "U2",
+      "pad": "10",
+      "pinfunc": "NC_10",
+      "x": 122.5,
+      "y": 64.0115,
+      "w": 0.25,
+      "h": 0.65,
+      "net": "unconnected-(U2-NC-Pad10)",
+      "layers": "\"F.Cu\" \"F.Mask\" \"F.Paste\""
+    }
+  ]
+}

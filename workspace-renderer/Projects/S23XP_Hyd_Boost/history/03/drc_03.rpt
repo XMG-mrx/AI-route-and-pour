@@ -1,0 +1,161 @@
+** Drc report for S23XP_Hyd_Boost.kicad_pcb **
+** Created on 2026-08-11T17:57:28 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 33 DRC violations **
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(108.0000 mm, 66.9250 mm): Track [Net-(C10-Pad1)] on Top, length 1.8550 mm
+    @(105.0000 mm, 68.0000 mm): Track [VDDIN] on Top, length 9.5000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 Net-(U2-EN))
+    Local override; error
+    @(127.5500 mm, 63.0000 mm): Track [GNDREF] on Top, length 6.0632 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(R4-Pad2) 和 Net-(U2-FB))
+    Local override; error
+    @(125.5200 mm, 59.5000 mm): Pad 1 [Net-(R4-Pad2)] of R5 on Top
+    @(125.5200 mm, 59.5000 mm): Track [Net-(U2-FB)] on Top, length 1.4142 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(R4-Pad2) 和 Net-(U2-FB))
+    Local override; error
+    @(125.5200 mm, 59.5000 mm): Pad 1 [Net-(R4-Pad2)] of R5 on Top
+    @(123.5000 mm, 59.6200 mm): Track [Net-(U2-FB)] on Top, length 2.0236 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDDIN 和 unconnected-(U2-NC-Pad8))
+    Local override; error
+    @(121.0000 mm, 64.0115 mm): Track [VDDIN] on Top, length 7.1605 mm
+    @(121.5000 mm, 64.0115 mm): Pad 8 [unconnected-(U2-NC-Pad8)] of U2 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1736 mm)
+    Local override; error
+    @(127.5500 mm, 63.0000 mm): Track [GNDREF] on Top, length 6.0632 mm
+    @(127.0000 mm, 61.5100 mm): Track [Net-(U2-EN)] on Top, length 1.7918 mm
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1628 mm)
+    Local override; error
+    @(127.5500 mm, 63.0000 mm): Track [GNDREF] on Top, length 6.0632 mm
+    @(127.0000 mm, 62.6000 mm): Track [Net-(U2-EN)] on Top, length 1.5000 mm
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.0016 mm)
+    Local override; error
+    @(122.0000 mm, 61.0885 mm): Track [Net-(U2-FB)] on Top, length 2.0992 mm
+    @(122.5000 mm, 61.1885 mm): Pad 1 [unconnected-(U2-NC-Pad1)] of U2 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1100 mm)
+    Local override; error
+    @(128.5000 mm, 62.6000 mm): Track [Net-(U2-EN)] on Top, length 1.0900 mm
+    @(128.0200 mm, 62.6000 mm): Pad 1 [VDDIN] of R2 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.0400 mm)
+    Local override; error
+    @(108.9800 mm, 68.5000 mm): Pad 1 [Net-(C10-Pad1)] of C10 on Top
+    @(105.0000 mm, 68.0000 mm): Track [VDDIN] on Top, length 9.5000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-FB) 和 VDD_BOOST)
+    Local override; error
+    @(124.5200 mm, 58.5000 mm): Pad 2 [Net-(U2-FB)] of C5 on Top
+    @(121.5000 mm, 57.0000 mm): Track [VDD_BOOST] on Top, length 4.2533 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 Net-(R4-Pad2))
+    Local override; error
+    @(125.4800 mm, 58.5000 mm): Track [VDD_BOOST] on Top, length 1.4145 mm
+    @(126.5000 mm, 59.4800 mm): Pad 2 [Net-(R4-Pad2)] of R4 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-FB) 和 GNDREF)
+    Local override; error
+    @(124.5000 mm, 59.5000 mm): Pad 2 [Net-(U2-FB)] of R5 on Top
+    @(124.5000 mm, 59.6000 mm): Track [GNDREF] on Top, length 1.0296 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 Net-(U2-FB))
+    Local override; error
+    @(123.5000 mm, 58.6000 mm): Track [GNDREF] on Top, length 1.4142 mm
+    @(124.5000 mm, 59.5000 mm): Pad 2 [Net-(U2-FB)] of R5 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 unconnected-(U2-NC-Pad10))
+    Local override; error
+    @(125.5000 mm, 62.4900 mm): Track [Net-(U2-EN)] on Top, length 3.8164 mm
+    @(122.5000 mm, 64.0115 mm): Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.0495 mm)
+    Local override; error
+    @(121.0000 mm, 64.0115 mm): Track [VDDIN] on Top, length 7.1605 mm
+    @(122.5000 mm, 67.9000 mm): Track [GNDREF] on Top, length 7.0365 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(126.5000 mm, 59.4800 mm): Track [Net-(R4-Pad2)] on Top, length 0.9802 mm
+    @(123.5000 mm, 59.6200 mm): Track [Net-(U2-FB)] on Top, length 2.0236 mm
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(123.5000 mm, 58.6000 mm): Track [GNDREF] on Top, length 1.4142 mm
+    @(124.5000 mm, 59.5000 mm): Pad 2 [Net-(U2-FB)] of R5 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.0000 mm, 64.0115 mm): Track [VDDIN] on Top, length 7.1605 mm
+    @(127.0000 mm, 62.6000 mm): Pad 2 [Net-(U2-EN)] of R2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.5000 mm, 57.0000 mm): Track [VDD_BOOST] on Top, length 4.2533 mm
+    @(124.5200 mm, 58.5000 mm): Pad 2 [Net-(U2-FB)] of C5 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(124.5000 mm, 59.6000 mm): Track [GNDREF] on Top, length 1.0296 mm
+    @(124.5000 mm, 59.5000 mm): Pad 2 [Net-(U2-FB)] of R5 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.0000 mm, 64.0115 mm): Track [VDDIN] on Top, length 7.1605 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.4800 mm, 58.5000 mm): Track [VDD_BOOST] on Top, length 1.4145 mm
+    @(126.5000 mm, 59.4800 mm): Pad 2 [Net-(R4-Pad2)] of R4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.0000 mm, 64.0115 mm): Track [VDDIN] on Top, length 7.1605 mm
+    @(121.5000 mm, 64.0115 mm): Pad 8 [unconnected-(U2-NC-Pad8)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.0000 mm, 64.0115 mm): Track [VDDIN] on Top, length 7.1605 mm
+    @(122.0000 mm, 64.0115 mm): Pad 9 [Net-(U2-EN)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 62.6000 mm): Track [Net-(U2-EN)] on Top, length 1.5000 mm
+    @(128.0200 mm, 62.6000 mm): Pad 1 [VDDIN] of R2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.0000 mm, 64.0115 mm): Track [VDDIN] on Top, length 7.1605 mm
+    @(122.5000 mm, 64.0115 mm): Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.5500 mm, 63.0000 mm): Track [GNDREF] on Top, length 6.0632 mm
+    @(127.0000 mm, 62.6000 mm): Pad 2 [Net-(U2-EN)] of R2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5000 mm, 62.4900 mm): Track [Net-(U2-EN)] on Top, length 3.8164 mm
+    @(122.5000 mm, 64.0115 mm): Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.5500 mm, 63.0000 mm): Track [GNDREF] on Top, length 6.0632 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(123.5000 mm, 59.6200 mm): Track [Net-(U2-FB)] on Top, length 2.0236 mm
+    @(125.5200 mm, 59.5000 mm): Pad 1 [Net-(R4-Pad2)] of R5 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5200 mm, 59.5000 mm): Track [Net-(U2-FB)] on Top, length 1.4142 mm
+    @(125.5200 mm, 59.5000 mm): Pad 1 [Net-(R4-Pad2)] of R5 on Top
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(122.0000 mm, 61.0885 mm): Track [Net-(U2-FB)] on Top, length 0.5500 mm
+
+** Found 3 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.4800 mm, 58.5000 mm): Track [VDD_BOOST] on Top, length 1.4145 mm
+    @(126.5000 mm, 58.5200 mm): Pad 1 [VDD_BOOST] of R4 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(100.0000 mm, 56.5000 mm): Track [GNDREF] on Top, length 12.0000 mm
+    @(103.0000 mm, 65.3500 mm): Track [GNDREF] on Top, length 2.0304 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.5000 mm, 58.6000 mm): Track [GNDREF] on Top, length 1.4142 mm
+    @(113.0000 mm, 56.6000 mm): Track [GNDREF] on Top, length 2.0025 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

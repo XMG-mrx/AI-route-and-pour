@@ -1,0 +1,8 @@
+C:\Users\runxun.ma\AppData\Roaming\npm\node_modules\openclaw\skills\draw-pcb\scripts\vendor\KiCadRoutingTools\rust_router\target\release\build\target-lexicon-03f86c657b30bb8f\build_script_build-03f86c657b30bb8f.d: C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\build.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\src/data_model.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\src/triple.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\src/targets.rs
+
+C:\Users\runxun.ma\AppData\Roaming\npm\node_modules\openclaw\skills\draw-pcb\scripts\vendor\KiCadRoutingTools\rust_router\target\release\build\target-lexicon-03f86c657b30bb8f\build_script_build-03f86c657b30bb8f.exe: C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\build.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\src/data_model.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\src/triple.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\src/targets.rs
+
+C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\build.rs:
+C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\src/data_model.rs:
+C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\src/triple.rs:
+C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\target-lexicon-0.12.16\src/targets.rs:

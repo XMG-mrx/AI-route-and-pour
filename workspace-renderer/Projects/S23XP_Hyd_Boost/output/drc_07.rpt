@@ -1,0 +1,236 @@
+** Drc report for S23XP_Hyd_Boost.kicad_pcb **
+** Created on 2026-08-11T18:48:08 **
+** Report includes: Errors, Warnings **
+
+** Found 18 DRC violations **
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(C10-Pad1) 和 Net-(D2-A))
+    Local override; error
+    @(108.0000 mm, 61.0000 mm): Track [Net-(C10-Pad1)] on Top, length 7.7500 mm
+    @(108.0000 mm, 61.0000 mm): Pad 1 [Net-(D2-A)] of R1 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(R4-Pad2) 和 VDD_BOOST)
+    Local override; error
+    @(125.5200 mm, 59.5000 mm): Track [Net-(R4-Pad2)] on Top, length 1.3859 mm
+    @(126.5000 mm, 58.5200 mm): Pad 1 [VDD_BOOST] of R4 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 Net-(U2-FB))
+    Local override; error
+    @(123.5000 mm, 58.6000 mm): Pad 2 [GNDREF] of R6 on Top
+    @(123.5000 mm, 58.6000 mm): Track [Net-(U2-FB)] on Top, length 1.3454 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 GNDREF)
+    Local override; error
+    @(127.0000 mm, 60.4900 mm): Track [Net-(U2-EN)] on Top, length 2.1100 mm
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-FB) 和 GNDREF)
+    Local override; error
+    @(122.0000 mm, 61.1885 mm): Track [Net-(U2-FB)] on Top, length 2.9917 mm
+    @(123.5000 mm, 58.6000 mm): Pad 2 [GNDREF] of R6 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 GNDREF)
+    Local override; error
+    @(125.5000 mm, 60.9400 mm): Track [Net-(U2-EN)] on Top, length 1.5660 mm
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1551 mm)
+    Local override; error
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+    @(122.0000 mm, 64.0115 mm): Track [Net-(U2-EN)] on Top, length 4.6566 mm
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 60.4900 mm): Track [Net-(U2-EN)] on Top, length 2.1100 mm
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(122.0000 mm, 61.1885 mm): Track [Net-(U2-FB)] on Top, length 2.9917 mm
+    @(123.5000 mm, 58.6000 mm): Pad 2 [GNDREF] of R6 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(123.5000 mm, 58.6000 mm): Track [Net-(U2-FB)] on Top, length 1.3454 mm
+    @(123.5000 mm, 58.6000 mm): Pad 2 [GNDREF] of R6 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(108.0000 mm, 61.0000 mm): Track [Net-(C10-Pad1)] on Top, length 7.7500 mm
+    @(108.0000 mm, 61.0000 mm): Pad 1 [Net-(D2-A)] of R1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5200 mm, 59.5000 mm): Track [Net-(R4-Pad2)] on Top, length 1.3859 mm
+    @(126.5000 mm, 58.5200 mm): Pad 1 [VDD_BOOST] of R4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(122.0000 mm, 64.0115 mm): Track [Net-(U2-EN)] on Top, length 4.6566 mm
+    @(122.5000 mm, 64.0115 mm): Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(122.0000 mm, 64.0115 mm): Track [Net-(U2-EN)] on Top, length 4.6566 mm
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5000 mm, 60.9400 mm): Track [Net-(U2-EN)] on Top, length 1.5660 mm
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5000 mm, 60.9400 mm): Track [Net-(U2-EN)] on Top, length 1.5660 mm
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+[lib_footprint_issues]: 当前配置中未启用封装库 'Boost'
+    Local override; warning
+    @(121.5000 mm, 62.6000 mm): Footprint U2
+[lib_footprint_issues]: 当前配置中未启用封装库 'Boost'
+    Local override; warning
+    @(114.5000 mm, 64.5000 mm): Footprint L1
+
+** Found 37 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.0000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R8 on Top
+    @(104.5000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.0000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R8 on Top
+    @(101.0000 mm, 63.2000 mm): Pad 1 [VDD_BOOST] of D1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C11 on Top
+    @(104.5000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C6 on Top
+    @(111.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C9 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C6 on Top
+    @(107.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C11 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C9 on Top
+    @(113.0000 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.0000 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C7 on Top
+    @(115.0000 mm, 58.0500 mm): Pad 1 [VDD_BOOST] of C8 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.8500 mm, 58.4800 mm): Pad 1 [VDD_BOOST] of D2 on Top
+    @(115.0000 mm, 58.0500 mm): Pad 1 [VDD_BOOST] of C8 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(116.8500 mm, 58.4800 mm): Pad 1 [VDD_BOOST] of D2 on Top
+    @(125.4800 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C5 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.4800 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C5 on Top
+    @(126.5000 mm, 58.5200 mm): Pad 1 [VDD_BOOST] of R4 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.5000 mm, 56.5000 mm): Pad 2 [GNDREF] of R7 on Top
+    @(102.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of R8 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.5000 mm, 56.5000 mm): Pad 2 [GNDREF] of R7 on Top
+    @(105.0000 mm, 65.0000 mm): Pad 2 [GNDREF] of C1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.0000 mm, 65.0000 mm): Pad 2 [GNDREF] of C1 on Top
+    @(103.0000 mm, 65.3500 mm): Pad 2 [GNDREF] of C3 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C11 on Top
+    @(104.5000 mm, 56.5000 mm): Pad 2 [GNDREF] of R7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.9800 mm, 68.7500 mm): Pad 2 [GNDREF] of C10 on Top
+    @(105.0000 mm, 65.0000 mm): Pad 2 [GNDREF] of C1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C6 on Top
+    @(107.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C11 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C9 on Top
+    @(109.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C6 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C9 on Top
+    @(113.0000 mm, 56.6000 mm): Pad 2 [GNDREF] of C7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C8 on Top
+    @(113.0000 mm, 56.6000 mm): Pad 2 [GNDREF] of C7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+    @(122.5000 mm, 67.9000 mm): Pad 2 [GNDREF] of C2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.5000 mm, 58.6000 mm): Pad 2 [GNDREF] of R6 on Top
+    @(115.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C8 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+    @(123.5000 mm, 58.6000 mm): Pad 2 [GNDREF] of R6 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+    @(126.8900 mm, 62.4900 mm): Track [Net-(U2-EN)] on Top, length 0.1556 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.0000 mm, 66.5000 mm): Pad 2 [VDDIN] of D1 on Top
+    @(103.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C3 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C3 on Top
+    @(105.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C1 on Top
+    @(114.5000 mm, 67.5000 mm): Pad 1 [VDDIN] of L1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.0000 mm, 64.0115 mm): Pad 7 [VDDIN] of U2 on Top
+    @(114.5000 mm, 67.5000 mm): Pad 1 [VDDIN] of L1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+    @(121.0000 mm, 64.0115 mm): Pad 7 [VDDIN] of U2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+    @(128.0200 mm, 62.6000 mm): Pad 1 [VDDIN] of R2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.5000 mm, 58.6000 mm): Track [Net-(U2-FB)] on Top, length 1.3454 mm
+    @(123.5000 mm, 59.6200 mm): Pad 1 [Net-(U2-FB)] of R6 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.0000 mm, 61.0000 mm): Pad 1 [Net-(D2-A)] of R1 on Top
+    @(114.5000 mm, 61.5000 mm): Pad 2 [Net-(D2-A)] of L1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.5000 mm, 61.5000 mm): Pad 2 [Net-(D2-A)] of L1 on Top
+    @(120.5000 mm, 61.1885 mm): Pad 5 [Net-(D2-A)] of U2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.5000 mm, 61.1885 mm): Pad 5 [Net-(D2-A)] of U2 on Top
+    @(121.0000 mm, 61.1885 mm): Pad 4 [Net-(D2-A)] of U2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.5000 mm, 61.1885 mm): Pad 5 [Net-(D2-A)] of U2 on Top
+    @(120.1500 mm, 58.4800 mm): Pad 2 [Net-(D2-A)] of D2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.5000 mm, 59.4800 mm): Pad 2 [Net-(R4-Pad2)] of R4 on Top
+    @(125.5200 mm, 59.5000 mm): Track [Net-(R4-Pad2)] on Top, length 1.3859 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,2 @@
+Written 30 trace entries (no zones)
+DONE

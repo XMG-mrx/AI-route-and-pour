@@ -1,0 +1,39 @@
+--- PAD BLOCK 1 ---
+(pad "1" smd roundrect
+			(at -0.95 0 90)
+			(size 1 1.45)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "VDD_BOOST")
+			(pintype "passive")
+			(uuid "9815ba72-8a6d-4389-a401-a417cddc2058")
+		)
+		(pad "2" smd roundrect
+			(
+
+--- PAD BLOCK 2 ---
+(pad "2" smd roundrect
+			(at 0.95 0 90)
+			(size 1 1.45)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GNDREF")
+			(pintype "passive")
+			(uuid "9a9f7229-7863-41dc-91fe-7a0006d91d53")
+		)
+		(embedded_fonts no)
+		(model "$
+
+--- PAD BLOCK 3 ---
+(pad "1" smd roundrect
+			(at -0.51 0 90)
+			(size 0.54 0.64)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U2-EN)")
+			(pintype "passive")
+			(uuid "280ac086-5af0-482c-887c-b75fbd4f36c2")
+		)
+		(pad "2" smd roundrect
+
+Total pad entries found: 55

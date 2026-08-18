@@ -1,0 +1,959 @@
+** Drc report for S23XP_Hyd_Boost.kicad_pcb **
+** Created on 2026-08-11T16:45:03 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 202 DRC violations **
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 VDD_BOOST)
+    Local override; error
+    @(102.0000 mm, 59.4200 mm): Track [<no net>] on Top, length 2.5000 mm
+    @(102.0000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R8 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 )
+    Local override; error
+    @(112.0000 mm, 66.0000 mm): Track [Net-(U2-EN)] on Top, length 4.1044 mm
+    @(105.0000 mm, 66.9000 mm): Track [<no net>] on Top, length 5.0804 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 GNDREF)
+    Local override; error
+    @(109.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0000 mm
+    @(109.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C6 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 Net-(D2-A))
+    Local override; error
+    @(110.0000 mm, 63.0000 mm): Track [GNDREF] on Top, length 4.7434 mm
+    @(114.5000 mm, 61.5000 mm): Pad 2 [Net-(D2-A)] of L1 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)
+    Local override; error
+    @(121.1000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 VDDIN)
+    Local override; error
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+    @(127.0000 mm, 60.4900 mm): Track [VDDIN] on Top, length 1.5660 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 unconnected-(U2-NC-Pad1) 和 Net-(D2-A))
+    Local override; error
+    @(108.0000 mm, 61.0000 mm): Track [unconnected-(U2-NC-Pad1)] on Top, length 3.0000 mm
+    @(108.0000 mm, 61.0000 mm): Pad 1 [Net-(D2-A)] of R1 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-FB) 和 VDD_BOOST)
+    Local override; error
+    @(126.5000 mm, 58.5200 mm): Track [Net-(U2-FB)] on Top, length 2.2272 mm
+    @(125.4800 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C5 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDDIN 和 GNDREF)
+    Local override; error
+    @(125.5000 mm, 60.9400 mm): Track [VDDIN] on Top, length 4.6556 mm
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-FB) 和 VDD_BOOST)
+    Local override; error
+    @(124.5200 mm, 58.5000 mm): Track [Net-(U2-FB)] on Top, length 1.9801 mm
+    @(125.4800 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C5 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 VDDIN)
+    Local override; error
+    @(127.0000 mm, 61.5100 mm): Pad 1 [Net-(U2-EN)] of R3 on Top
+    @(127.0000 mm, 62.6000 mm): Track [VDDIN] on Top, length 2.1100 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 VDDIN)
+    Local override; error
+    @(114.5000 mm, 67.5000 mm): Track [Net-(U2-EN)] on Top, length 2.9155 mm
+    @(114.5000 mm, 67.5000 mm): Pad 1 [VDDIN] of L1 on Top
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(127.0000 mm, 62.6000 mm): Track [VDDIN] on Top, length 2.1100 mm
+    @(126.8900 mm, 62.4900 mm): Track [Net-(U2-EN)] on Top, length 0.1556 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(D2-A) 和 Net-(U2-EN))
+    Local override; error
+    @(120.1500 mm, 58.4800 mm): Pad 2 [Net-(D2-A)] of D2 on Top
+    @(120.1500 mm, 58.4800 mm): Track [Net-(U2-EN)] on Top, length 1.9060 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 Net-(D2-A))
+    Local override; error
+    @(120.5000 mm, 60.0000 mm): Track [Net-(U2-EN)] on Top, length 1.5598 mm
+    @(120.1500 mm, 58.4800 mm): Pad 2 [Net-(D2-A)] of D2 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 Net-(D2-A))
+    Local override; error
+    @(120.8000 mm, 60.0000 mm): Track [Net-(U2-EN)] on Top, length 1.6531 mm
+    @(120.1500 mm, 58.4800 mm): Pad 2 [Net-(D2-A)] of D2 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 VDDIN)
+    Local override; error
+    @(122.0000 mm, 65.0000 mm): Track [GNDREF] on Top, length 2.9428 mm
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 VDD_BOOST)
+    Local override; error
+    @(107.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 2.0000 mm
+    @(109.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C6 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 VDDIN)
+    Local override; error
+    @(128.0200 mm, 62.6000 mm): Track [GNDREF] on Top, length 1.7322 mm
+    @(128.0200 mm, 62.6000 mm): Pad 1 [VDDIN] of R2 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 VDD_BOOST)
+    Local override; error
+    @(109.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 4.0012 mm
+    @(109.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C6 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 VDD_BOOST)
+    Local override; error
+    @(103.0000 mm, 65.3500 mm): Track [GNDREF] on Top, length 2.9364 mm
+    @(101.0000 mm, 63.2000 mm): Pad 1 [VDD_BOOST] of D1 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)
+    Local override; error
+    @(121.1000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(117.0000 mm, 62.0000 mm): Track [Net-(U2-EN)] on Top, length 6.0415 mm
+    @(114.5000 mm, 61.5000 mm): Track [GNDREF] on Top, length 4.0311 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 Net-(U2-FB))
+    Local override; error
+    @(123.5000 mm, 58.6000 mm): Pad 2 [GNDREF] of R6 on Top
+    @(122.0000 mm, 61.1900 mm): Track [Net-(U2-FB)] on Top, length 2.9930 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 unconnected-(U2-NC-Pad6))
+    Local override; error
+    @(118.0000 mm, 63.5000 mm): Track [GNDREF] on Top, length 3.0430 mm
+    @(120.5000 mm, 64.0115 mm): Pad 6 [unconnected-(U2-NC-Pad6)] of U2 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1250 mm)
+    Local override; error
+    @(121.0000 mm, 61.1885 mm): Pad 4 [Net-(D2-A)] of U2 on Top
+    @(120.5000 mm, 61.1900 mm): Track [Net-(U2-EN)] on Top, length 1.1900 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(103.0000 mm, 64.0000 mm): Track [GNDREF] on Top, length 7.0711 mm
+    @(108.0000 mm, 61.0000 mm): Track [unconnected-(U2-NC-Pad1)] on Top, length 3.0000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 VDD_BOOST)
+    Local override; error
+    @(101.0000 mm, 63.2000 mm): Track [GNDREF] on Top, length 2.1541 mm
+    @(101.0000 mm, 63.2000 mm): Pad 1 [VDD_BOOST] of D1 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1750 mm)
+    Local override; error
+    @(121.0000 mm, 64.0100 mm): Track [GNDREF] on Top, length 1.4072 mm
+    @(120.5000 mm, 64.0115 mm): Pad 6 [unconnected-(U2-NC-Pad6)] of U2 on Top
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(126.5000 mm, 59.4800 mm): Track [VDD_BOOST] on Top, length 1.4800 mm
+    @(126.5000 mm, 58.5200 mm): Track [Net-(U2-FB)] on Top, length 2.2272 mm
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1918 mm)
+    Local override; error
+    @(126.5000 mm, 58.0000 mm): Track [VDD_BOOST] on Top, length 1.1360 mm
+    @(126.5000 mm, 58.5200 mm): Track [Net-(U2-FB)] on Top, length 2.2272 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(103.0000 mm, 65.3500 mm): Track [GNDREF] on Top, length 2.9364 mm
+    @(101.0000 mm, 66.5000 mm): Track [VDD_BOOST] on Top, length 8.5000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 GNDREF)
+    Local override; error
+    @(120.0000 mm, 57.0000 mm): Track [VDD_BOOST] on Top, length 5.0249 mm
+    @(115.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C8 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 GNDREF)
+    Local override; error
+    @(101.0000 mm, 58.0000 mm): Track [VDD_BOOST] on Top, length 1.8028 mm
+    @(102.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of R8 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1918 mm)
+    Local override; error
+    @(125.4800 mm, 58.5000 mm): Track [VDD_BOOST] on Top, length 1.5000 mm
+    @(126.5000 mm, 58.5200 mm): Track [Net-(U2-FB)] on Top, length 2.2272 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 GNDREF)
+    Local override; error
+    @(116.8500 mm, 57.0000 mm): Track [VDD_BOOST] on Top, length 1.9164 mm
+    @(115.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C8 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 VDD_BOOST)
+    Local override; error
+    @(113.0000 mm, 56.6000 mm): Pad 2 [GNDREF] of C7 on Top
+    @(113.0000 mm, 56.6000 mm): Track [VDD_BOOST] on Top, length 2.0025 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 GNDREF)
+    Local override; error
+    @(107.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0000 mm
+    @(107.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C11 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 GNDREF)
+    Local override; error
+    @(104.5000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.5000 mm
+    @(107.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C11 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 VDD_BOOST)
+    Local override; error
+    @(113.0000 mm, 56.6000 mm): Pad 2 [GNDREF] of C7 on Top
+    @(111.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0025 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 VDD_BOOST)
+    Local override; error
+    @(104.5000 mm, 56.5000 mm): Pad 2 [GNDREF] of R7 on Top
+    @(102.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.5000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 )
+    Local override; error
+    @(127.0000 mm, 61.5100 mm): Pad 1 [Net-(U2-EN)] of R3 on Top
+    @(127.0000 mm, 61.5100 mm): Track [<no net>] on Top, length 1.0900 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 )
+    Local override; error
+    @(127.0000 mm, 61.5100 mm): Pad 1 [Net-(U2-EN)] of R3 on Top
+    @(127.0000 mm, 61.5100 mm): Track [<no net>] on Top, length 1.0000 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 Net-(U2-EN))
+    Local override; error
+    @(125.0000 mm, 62.0000 mm): Track [<no net>] on Top, length 3.5511 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.0364 mm)
+    Local override; error
+    @(126.0000 mm, 61.5000 mm): Track [<no net>] on Top, length 1.1180 mm
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 Net-(U2-FB))
+    Local override; error
+    @(123.5000 mm, 59.6200 mm): Track [<no net>] on Top, length 1.3800 mm
+    @(123.5000 mm, 59.6200 mm): Pad 1 [Net-(U2-FB)] of R6 on Top
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(125.5000 mm, 60.9400 mm): Track [VDDIN] on Top, length 4.6556 mm
+    @(124.0000 mm, 63.0000 mm): Track [<no net>] on Top, length 2.5318 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 Net-(U2-EN))
+    Local override; error
+    @(125.5000 mm, 62.4900 mm): Track [<no net>] on Top, length 1.5843 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 unconnected-(U2-NC-Pad1) 和 )
+    Local override; error
+    @(122.5000 mm, 61.1885 mm): Pad 1 [unconnected-(U2-NC-Pad1)] of U2 on Top
+    @(123.5000 mm, 61.0000 mm): Track [<no net>] on Top, length 2.5612 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(117.0000 mm, 62.0000 mm): Track [Net-(U2-EN)] on Top, length 6.0415 mm
+    @(110.0000 mm, 66.0000 mm): Track [<no net>] on Top, length 6.1847 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDDIN 和 )
+    Local override; error
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+    @(122.5000 mm, 66.0000 mm): Track [<no net>] on Top, length 1.8028 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 Net-(C10-Pad1))
+    Local override; error
+    @(107.0000 mm, 67.0000 mm): Track [<no net>] on Top, length 2.6425 mm
+    @(108.0000 mm, 66.9250 mm): Pad 2 [Net-(C10-Pad1)] of R1 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 Net-(U2-EN))
+    Local override; error
+    @(123.5000 mm, 64.5000 mm): Track [<no net>] on Top, length 2.8355 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 Net-(U2-EN))
+    Local override; error
+    @(116.0000 mm, 64.5000 mm): Track [<no net>] on Top, length 6.6708 mm
+    @(117.0000 mm, 62.0000 mm): Track [Net-(U2-EN)] on Top, length 6.0415 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 Net-(C10-Pad1))
+    Local override; error
+    @(105.0000 mm, 66.9000 mm): Track [<no net>] on Top, length 2.0025 mm
+    @(108.0000 mm, 66.9250 mm): Pad 2 [Net-(C10-Pad1)] of R1 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDDIN 和 )
+    Local override; error
+    @(103.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C3 on Top
+    @(103.0000 mm, 66.9000 mm): Track [<no net>] on Top, length 2.0000 mm
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(119.0000 mm, 60.0000 mm): Track [Net-(U2-EN)] on Top, length 2.8284 mm
+    @(118.0000 mm, 59.5000 mm): Track [<no net>] on Top, length 4.6755 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 )
+    Local override; error
+    @(111.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C9 on Top
+    @(111.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 4.0153 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 )
+    Local override; error
+    @(111.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C9 on Top
+    @(113.0000 mm, 58.5000 mm): Track [<no net>] on Top, length 2.0025 mm
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.0179 mm)
+    Local override; error
+    @(115.0000 mm, 58.0500 mm): Track [<no net>] on Top, length 3.3320 mm
+    @(116.8500 mm, 58.4800 mm): Track [VDD_BOOST] on Top, length 1.4800 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 VDD_BOOST 和 )
+    Local override; error
+    @(104.5000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R7 on Top
+    @(104.5000 mm, 59.4200 mm): Track [<no net>] on Top, length 2.7001 mm
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1250 mm)
+    Local override; error
+    @(121.5000 mm, 61.1885 mm): Pad 3 [unconnected-(U2-NC-Pad3)] of U2 on Top
+    @(121.0000 mm, 61.1900 mm): Track [Net-(U2-EN)] on Top, length 1.2067 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络  和 GNDREF)
+    Local override; error
+    @(123.5000 mm, 64.5000 mm): Track [<no net>] on Top, length 2.8355 mm
+    @(127.0000 mm, 64.0000 mm): Track [GNDREF] on Top, length 5.0990 mm
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1000 mm)
+    Local override; error
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+    @(121.5000 mm, 62.9000 mm): Via [<no net>] on Top - Bottom
+[tracks_crossing]: Tracks crossing
+    Local override; error
+    @(112.0000 mm, 66.0000 mm): Track [Net-(U2-EN)] on Top, length 4.1044 mm
+    @(108.0000 mm, 64.0000 mm): Track [unconnected-(U2-NC-Pad1)] on Top, length 4.7500 mm
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(R4-Pad2) 和 Net-(U2-FB))
+    Local override; error
+    @(125.5200 mm, 59.5000 mm): Pad 1 [Net-(R4-Pad2)] of R5 on Top
+    @(125.5200 mm, 59.5000 mm): Track [Net-(U2-FB)] on Top, length 1.0200 mm
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1000 mm)
+    Local override; error
+    @(121.5000 mm, 62.3000 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)
+    Local override; error
+    @(121.9000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 Net-(C10-Pad1))
+    Local override; error
+    @(112.0000 mm, 66.0000 mm): Track [Net-(U2-EN)] on Top, length 4.1044 mm
+    @(108.0000 mm, 66.9250 mm): Pad 2 [Net-(C10-Pad1)] of R1 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 GNDREF 和 VDDIN)
+    Local override; error
+    @(122.0000 mm, 65.0000 mm): Track [GNDREF] on Top, length 2.9428 mm
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+[shorting_items]: 短路了两个不同网络的项目 (网络 Net-(U2-EN) 和 VDDIN)
+    Local override; error
+    @(117.0000 mm, 62.0000 mm): Track [Net-(U2-EN)] on Top, length 6.0415 mm
+    @(114.5000 mm, 67.5000 mm): Pad 1 [VDDIN] of L1 on Top
+[clearance]: 间距违规 ( 间距 0.2000 mm; 实际 0.1500 mm)
+    Local override; error
+    @(121.9000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+    @(121.1000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+    @(121.1000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+    @(121.5000 mm, 62.3000 mm): Via [<no net>] on Top - Bottom
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+    @(121.5000 mm, 62.9000 mm): Via [<no net>] on Top - Bottom
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+    @(121.9000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[hole_clearance]: 孔间距违规 (<电路板配置> 中的 "孔" 约束 间距 0.2500 mm; 实际 0.0000 mm)
+    Rule: <电路板配置> 中的 "孔" 约束; error
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+    @(121.9000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.1000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.1000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.5000 mm, 62.3000 mm): Via [<no net>] on Top - Bottom
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.5000 mm, 62.9000 mm): Via [<no net>] on Top - Bottom
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.9000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[drill_out_of_range]: 孔径超出范围 (电路板配置约束 最小孔径 0.3000 mm; 实际 0.2000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.9000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+[via_diameter]: 过孔直径 (电路板配置约束 最小直径 0.5000 mm; 实际 0.4000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.1000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[via_diameter]: 过孔直径 (电路板配置约束 最小直径 0.5000 mm; 实际 0.4000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.1000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+[via_diameter]: 过孔直径 (电路板配置约束 最小直径 0.5000 mm; 实际 0.4000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.5000 mm, 62.3000 mm): Via [<no net>] on Top - Bottom
+[via_diameter]: 过孔直径 (电路板配置约束 最小直径 0.5000 mm; 实际 0.4000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.5000 mm, 62.9000 mm): Via [<no net>] on Top - Bottom
+[via_diameter]: 过孔直径 (电路板配置约束 最小直径 0.5000 mm; 实际 0.4000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.9000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[via_diameter]: 过孔直径 (电路板配置约束 最小直径 0.5000 mm; 实际 0.4000 mm)
+    Rule: 网络类 'Default'; error
+    @(121.9000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.1000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.0000 mm, 62.0000 mm): Track [<no net>] on Top, length 3.5511 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 60.4900 mm): Track [VDDIN] on Top, length 1.5660 mm
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.1000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.0000 mm, 62.0000 mm): Track [<no net>] on Top, length 3.5511 mm
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 60.4900 mm): Track [VDDIN] on Top, length 1.5660 mm
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.5000 mm, 62.3000 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 61.5100 mm): Track [<no net>] on Top, length 1.0900 mm
+    @(127.0000 mm, 61.5100 mm): Pad 1 [Net-(U2-EN)] of R3 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.5000 mm, 62.9000 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5000 mm, 60.9400 mm): Track [VDDIN] on Top, length 4.6556 mm
+    @(122.0000 mm, 64.0115 mm): Pad 9 [Net-(U2-EN)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 61.5100 mm): Track [<no net>] on Top, length 1.0900 mm
+    @(127.0000 mm, 62.6000 mm): Pad 2 [Net-(U2-EN)] of R2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5000 mm, 60.9400 mm): Track [VDDIN] on Top, length 4.6556 mm
+    @(122.5000 mm, 64.0115 mm): Pad 10 [unconnected-(U2-NC-Pad10)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.9000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(102.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.5000 mm
+    @(104.5000 mm, 56.5000 mm): Pad 2 [GNDREF] of R7 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5000 mm, 60.9400 mm): Track [VDDIN] on Top, length 4.6556 mm
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(120.8000 mm, 60.0000 mm): Track [Net-(U2-EN)] on Top, length 1.6531 mm
+    @(120.1500 mm, 58.4800 mm): Pad 2 [Net-(D2-A)] of D2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(102.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.5000 mm
+    @(102.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of R8 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.9000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(122.0000 mm, 61.1900 mm): Track [Net-(U2-FB)] on Top, length 2.9930 mm
+    @(123.5000 mm, 58.6000 mm): Pad 2 [GNDREF] of R6 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(104.5000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.5000 mm
+    @(107.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C11 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(120.5000 mm, 61.1900 mm): Track [Net-(U2-EN)] on Top, length 1.1900 mm
+    @(120.5000 mm, 61.1885 mm): Pad 5 [Net-(D2-A)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(102.0000 mm, 59.4200 mm): Track [<no net>] on Top, length 2.5000 mm
+    @(104.5000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R7 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(104.5000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.5000 mm
+    @(104.5000 mm, 56.5000 mm): Pad 2 [GNDREF] of R7 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(120.5000 mm, 60.0000 mm): Track [Net-(U2-EN)] on Top, length 1.5598 mm
+    @(120.1500 mm, 58.4800 mm): Pad 2 [Net-(D2-A)] of D2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(126.5000 mm, 58.5200 mm): Track [Net-(U2-FB)] on Top, length 2.2272 mm
+    @(125.4800 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C5 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(102.0000 mm, 59.4200 mm): Track [<no net>] on Top, length 2.5000 mm
+    @(102.0000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R8 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(107.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0000 mm
+    @(107.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C11 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(120.1500 mm, 58.4800 mm): Track [Net-(U2-EN)] on Top, length 1.9060 mm
+    @(120.1500 mm, 58.4800 mm): Pad 2 [Net-(D2-A)] of D2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(126.5000 mm, 58.5200 mm): Track [Net-(U2-FB)] on Top, length 2.2272 mm
+    @(125.5200 mm, 59.5000 mm): Pad 1 [Net-(R4-Pad2)] of R5 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(107.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0000 mm
+    @(109.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C6 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(104.5000 mm, 59.4200 mm): Track [<no net>] on Top, length 2.7001 mm
+    @(107.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C11 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(101.0000 mm, 66.5000 mm): Track [VDD_BOOST] on Top, length 8.5000 mm
+    @(101.0000 mm, 66.5000 mm): Pad 2 [VDDIN] of D1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(109.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0000 mm
+    @(109.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C6 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(110.0000 mm, 63.0000 mm): Track [GNDREF] on Top, length 4.7434 mm
+    @(114.5000 mm, 61.5000 mm): Pad 2 [Net-(D2-A)] of L1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(109.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0000 mm
+    @(111.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C9 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(101.0000 mm, 58.0000 mm): Track [VDD_BOOST] on Top, length 1.8028 mm
+    @(102.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of R8 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(104.5000 mm, 59.4200 mm): Track [<no net>] on Top, length 2.7001 mm
+    @(104.5000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R7 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(114.5000 mm, 61.5000 mm): Track [GNDREF] on Top, length 4.0311 mm
+    @(114.5000 mm, 61.5000 mm): Pad 2 [Net-(D2-A)] of L1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(126.5000 mm, 58.5200 mm): Track [Net-(U2-FB)] on Top, length 2.2272 mm
+    @(126.5000 mm, 58.5200 mm): Pad 1 [VDD_BOOST] of R4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(107.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 2.0000 mm
+    @(107.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C11 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(118.0000 mm, 63.5000 mm): Track [GNDREF] on Top, length 3.0430 mm
+    @(120.5000 mm, 64.0115 mm): Pad 6 [unconnected-(U2-NC-Pad6)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(116.0000 mm, 64.5000 mm): Track [<no net>] on Top, length 6.6708 mm
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(120.0000 mm, 57.0000 mm): Track [VDD_BOOST] on Top, length 5.0249 mm
+    @(115.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C8 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(118.0000 mm, 63.5000 mm): Track [GNDREF] on Top, length 3.0430 mm
+    @(121.0000 mm, 64.0115 mm): Pad 7 [VDDIN] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5200 mm, 59.5000 mm): Track [Net-(U2-FB)] on Top, length 1.0200 mm
+    @(125.5200 mm, 59.5000 mm): Pad 1 [Net-(R4-Pad2)] of R5 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.0000 mm, 64.0100 mm): Track [GNDREF] on Top, length 1.4072 mm
+    @(121.0000 mm, 64.0115 mm): Pad 7 [VDDIN] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(124.5200 mm, 58.5000 mm): Track [Net-(U2-FB)] on Top, length 1.9801 mm
+    @(125.4800 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C5 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(122.5000 mm, 66.0000 mm): Track [<no net>] on Top, length 1.8028 mm
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(126.5000 mm, 59.4800 mm): Track [VDD_BOOST] on Top, length 1.4800 mm
+    @(126.5000 mm, 59.4800 mm): Pad 2 [Net-(R4-Pad2)] of R4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(123.5000 mm, 64.5000 mm): Track [<no net>] on Top, length 2.8355 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(124.5200 mm, 58.5000 mm): Track [Net-(U2-FB)] on Top, length 1.9801 mm
+    @(126.5000 mm, 58.5200 mm): Pad 1 [VDD_BOOST] of R4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.0000 mm, 64.0100 mm): Track [GNDREF] on Top, length 1.4072 mm
+    @(121.5000 mm, 64.0115 mm): Pad 8 [unconnected-(U2-NC-Pad8)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(103.0000 mm, 65.3500 mm): Track [GNDREF] on Top, length 2.9364 mm
+    @(101.0000 mm, 63.2000 mm): Pad 1 [VDD_BOOST] of D1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(108.0000 mm, 61.0000 mm): Track [unconnected-(U2-NC-Pad1)] on Top, length 3.0000 mm
+    @(108.0000 mm, 61.0000 mm): Pad 1 [Net-(D2-A)] of R1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(125.5000 mm, 62.4900 mm): Track [<no net>] on Top, length 1.5843 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(108.0000 mm, 64.0000 mm): Track [unconnected-(U2-NC-Pad1)] on Top, length 4.7500 mm
+    @(108.0000 mm, 66.9250 mm): Pad 2 [Net-(C10-Pad1)] of R1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(101.0000 mm, 63.2000 mm): Track [GNDREF] on Top, length 2.1541 mm
+    @(101.0000 mm, 63.2000 mm): Pad 1 [VDD_BOOST] of D1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(122.0000 mm, 65.0000 mm): Track [GNDREF] on Top, length 2.9428 mm
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(124.0000 mm, 63.0000 mm): Track [<no net>] on Top, length 2.5318 mm
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(108.0000 mm, 64.0000 mm): Track [unconnected-(U2-NC-Pad1)] on Top, length 4.7500 mm
+    @(108.0200 mm, 68.5000 mm): Pad 2 [GNDREF] of C10 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(128.0200 mm, 62.6000 mm): Track [GNDREF] on Top, length 1.7322 mm
+    @(128.0200 mm, 62.6000 mm): Pad 1 [VDDIN] of R2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(123.5000 mm, 59.6200 mm): Track [<no net>] on Top, length 1.3800 mm
+    @(123.5000 mm, 59.6200 mm): Pad 1 [Net-(U2-FB)] of R6 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(117.0000 mm, 62.0000 mm): Track [Net-(U2-EN)] on Top, length 6.0415 mm
+    @(114.5000 mm, 67.5000 mm): Pad 1 [VDDIN] of L1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(111.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0025 mm
+    @(113.0000 mm, 56.6000 mm): Pad 2 [GNDREF] of C7 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(107.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 2.0000 mm
+    @(109.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C6 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(114.5000 mm, 67.5000 mm): Track [Net-(U2-EN)] on Top, length 2.9155 mm
+    @(114.5000 mm, 67.5000 mm): Pad 1 [VDDIN] of L1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(111.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0025 mm
+    @(111.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C9 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(109.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 4.0012 mm
+    @(113.0000 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C7 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(122.0000 mm, 65.0000 mm): Track [GNDREF] on Top, length 2.9428 mm
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(109.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 4.0012 mm
+    @(111.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C9 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(123.5000 mm, 61.0000 mm): Track [<no net>] on Top, length 2.5612 mm
+    @(122.5000 mm, 61.1885 mm): Pad 1 [unconnected-(U2-NC-Pad1)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(113.0000 mm, 56.6000 mm): Track [VDD_BOOST] on Top, length 2.0025 mm
+    @(113.0000 mm, 56.6000 mm): Pad 2 [GNDREF] of C7 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(121.0000 mm, 61.1900 mm): Track [Net-(U2-EN)] on Top, length 1.2067 mm
+    @(121.0000 mm, 61.1885 mm): Pad 4 [Net-(D2-A)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(112.0000 mm, 66.0000 mm): Track [Net-(U2-EN)] on Top, length 4.1044 mm
+    @(108.0000 mm, 66.9250 mm): Pad 2 [Net-(C10-Pad1)] of R1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(123.5000 mm, 61.0000 mm): Track [<no net>] on Top, length 2.5612 mm
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(113.0000 mm, 56.6000 mm): Track [VDD_BOOST] on Top, length 2.0025 mm
+    @(115.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C8 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 62.6000 mm): Track [VDDIN] on Top, length 2.1100 mm
+    @(127.0000 mm, 61.5100 mm): Pad 1 [Net-(U2-EN)] of R3 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 62.6000 mm): Track [VDDIN] on Top, length 2.1100 mm
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 61.5100 mm): Track [<no net>] on Top, length 1.0000 mm
+    @(127.0000 mm, 61.5100 mm): Pad 1 [Net-(U2-EN)] of R3 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(127.0000 mm, 62.6000 mm): Track [VDDIN] on Top, length 2.1100 mm
+    @(127.0000 mm, 62.6000 mm): Pad 2 [Net-(U2-EN)] of R2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(116.8500 mm, 57.0000 mm): Track [VDD_BOOST] on Top, length 1.9164 mm
+    @(115.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C8 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(126.0000 mm, 61.5000 mm): Track [<no net>] on Top, length 1.1180 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(109.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 4.0012 mm
+    @(109.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C6 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(113.0000 mm, 58.5000 mm): Track [<no net>] on Top, length 2.0025 mm
+    @(113.0000 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C7 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(113.0000 mm, 58.5000 mm): Track [<no net>] on Top, length 2.0025 mm
+    @(111.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C9 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(111.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 4.0153 mm
+    @(113.0000 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C7 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(111.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 4.0153 mm
+    @(115.0000 mm, 58.0500 mm): Pad 1 [VDD_BOOST] of C8 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(111.0000 mm, 58.4000 mm): Track [<no net>] on Top, length 4.0153 mm
+    @(111.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C9 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(115.0000 mm, 58.0500 mm): Track [<no net>] on Top, length 3.3320 mm
+    @(115.0000 mm, 58.0500 mm): Pad 1 [VDD_BOOST] of C8 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(115.0000 mm, 58.0500 mm): Track [<no net>] on Top, length 3.3320 mm
+    @(116.8500 mm, 58.4800 mm): Pad 1 [VDD_BOOST] of D2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(118.0000 mm, 59.5000 mm): Track [<no net>] on Top, length 4.6755 mm
+    @(120.5000 mm, 61.1885 mm): Pad 5 [Net-(D2-A)] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(118.0000 mm, 59.5000 mm): Track [<no net>] on Top, length 4.6755 mm
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(103.0000 mm, 66.9000 mm): Track [<no net>] on Top, length 2.0000 mm
+    @(103.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C3 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(103.0000 mm, 66.9000 mm): Track [<no net>] on Top, length 2.0000 mm
+    @(105.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(105.0000 mm, 66.9000 mm): Track [<no net>] on Top, length 2.0025 mm
+    @(108.0000 mm, 66.9250 mm): Pad 2 [Net-(C10-Pad1)] of R1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(105.0000 mm, 66.9000 mm): Track [<no net>] on Top, length 2.0025 mm
+    @(105.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(107.0000 mm, 67.0000 mm): Track [<no net>] on Top, length 2.6425 mm
+    @(108.0000 mm, 66.9250 mm): Pad 2 [Net-(C10-Pad1)] of R1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(107.0000 mm, 67.0000 mm): Track [<no net>] on Top, length 2.6425 mm
+    @(108.9800 mm, 68.5000 mm): Pad 1 [Net-(C10-Pad1)] of C10 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(107.0000 mm, 67.0000 mm): Track [<no net>] on Top, length 2.6425 mm
+    @(108.0200 mm, 68.5000 mm): Pad 2 [GNDREF] of C10 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(105.0000 mm, 66.9000 mm): Track [<no net>] on Top, length 5.0804 mm
+    @(108.0000 mm, 66.9250 mm): Pad 2 [Net-(C10-Pad1)] of R1 on Top
+[solder_mask_bridge]: 顶层阻焊开窗区域与不同网络的项目相连
+    Rule: <电路板配置> 中的 "阻焊层最小宽度"; error
+    @(105.0000 mm, 66.9000 mm): Track [<no net>] on Top, length 5.0804 mm
+    @(105.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C1 on Top
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(122.0000 mm, 61.0885 mm): Track [Net-(U2-FB)] on Top, length 0.5500 mm
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(121.1000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(121.1000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(121.5000 mm, 62.3000 mm): Via [<no net>] on Top - Bottom
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(121.5000 mm, 62.9000 mm): Via [<no net>] on Top - Bottom
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(121.9000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[via_dangling]: Via is not connected or connected on only one layer
+    Local override; warning
+    @(121.9000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+[hole_to_hole]: 钻孔太靠近其他孔 (电路板配置约束 最小 0.2495 mm; 实际 0.2031 mm)
+    Rule: 电路板配置约束; warning
+    @(121.5000 mm, 62.3000 mm): Via [<no net>] on Top - Bottom
+    @(121.1000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[hole_to_hole]: 钻孔太靠近其他孔 (电路板配置约束 最小 0.2495 mm; 实际 0.2031 mm)
+    Rule: 电路板配置约束; warning
+    @(121.1000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.9000 mm): Via [<no net>] on Top - Bottom
+[hole_to_hole]: 钻孔太靠近其他孔 (电路板配置约束 最小 0.2495 mm; 实际 0.2031 mm)
+    Rule: 电路板配置约束; warning
+    @(121.5000 mm, 62.3000 mm): Via [<no net>] on Top - Bottom
+    @(121.9000 mm, 62.3500 mm): Via [<no net>] on Top - Bottom
+[hole_to_hole]: 钻孔太靠近其他孔 (电路板配置约束 最小 0.2495 mm; 实际 0.2031 mm)
+    Rule: 电路板配置约束; warning
+    @(121.9000 mm, 62.8500 mm): Via [<no net>] on Top - Bottom
+    @(121.5000 mm, 62.9000 mm): Via [<no net>] on Top - Bottom
+
+** Found 38 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(102.0000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R8 on Top
+    @(104.5000 mm, 59.4250 mm): Pad 1 [VDD_BOOST] of R7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C11 on Top
+    @(104.5000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.5000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C6 on Top
+    @(107.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.0000 mm, 58.4000 mm): Pad 1 [VDD_BOOST] of C9 on Top
+    @(109.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(113.0000 mm, 58.5000 mm): Pad 1 [VDD_BOOST] of C7 on Top
+    @(111.0000 mm, 56.5000 mm): Track [VDD_BOOST] on Top, length 2.0025 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.0000 mm, 58.0500 mm): Pad 1 [VDD_BOOST] of C8 on Top
+    @(113.0000 mm, 56.6000 mm): Track [VDD_BOOST] on Top, length 2.0025 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(104.5000 mm, 56.5000 mm): Pad 2 [GNDREF] of R7 on Top
+    @(102.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of R8 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(105.0000 mm, 65.0000 mm): Track [GNDREF] on Top, length 2.0304 mm
+    @(108.0200 mm, 68.5000 mm): Pad 2 [GNDREF] of C10 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(107.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C11 on Top
+    @(104.5000 mm, 56.5000 mm): Pad 2 [GNDREF] of R7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(109.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C6 on Top
+    @(107.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C11 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C9 on Top
+    @(109.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C6 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(111.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C9 on Top
+    @(113.0000 mm, 56.6000 mm): Pad 2 [GNDREF] of C7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C8 on Top
+    @(113.0000 mm, 56.6000 mm): Pad 2 [GNDREF] of C7 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(115.0000 mm, 56.5000 mm): Pad 2 [GNDREF] of C8 on Top
+    @(110.0000 mm, 63.0000 mm): Track [GNDREF] on Top, length 4.7434 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(118.0000 mm, 63.5000 mm): Track [GNDREF] on Top, length 3.0430 mm
+    @(121.5000 mm, 62.6000 mm): Pad 11 [GNDREF] of U2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.5000 mm, 58.6000 mm): Pad 2 [GNDREF] of R6 on Top
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5000 mm, 60.9400 mm): Pad 2 [GNDREF] of C4 on Top
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(128.0200 mm, 62.6000 mm): Track [GNDREF] on Top, length 1.7322 mm
+    @(127.0000 mm, 60.4900 mm): Pad 2 [GNDREF] of R3 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.0000 mm, 64.0115 mm): Pad 9 [Net-(U2-EN)] of U2 on Top
+    @(121.0000 mm, 61.1900 mm): Track [Net-(U2-EN)] on Top, length 1.2067 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+    @(122.0000 mm, 64.0115 mm): Pad 9 [Net-(U2-EN)] of U2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.8900 mm, 62.4900 mm): Track [Net-(U2-EN)] on Top, length 0.1556 mm
+    @(127.0000 mm, 61.5100 mm): Pad 1 [Net-(U2-EN)] of R3 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(126.8900 mm, 62.4900 mm): Track [Net-(U2-EN)] on Top, length 0.1556 mm
+    @(125.5000 mm, 62.4900 mm): Pad 1 [Net-(U2-EN)] of C4 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(101.0000 mm, 66.5000 mm): Pad 2 [VDDIN] of D1 on Top
+    @(103.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C3 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(103.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C3 on Top
+    @(105.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.5000 mm, 67.5000 mm): Pad 1 [VDDIN] of L1 on Top
+    @(105.0000 mm, 66.9000 mm): Pad 1 [VDDIN] of C1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.0000 mm, 64.0115 mm): Pad 7 [VDDIN] of U2 on Top
+    @(125.5000 mm, 60.9400 mm): Track [VDDIN] on Top, length 4.6556 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(121.0000 mm, 64.0115 mm): Pad 7 [VDDIN] of U2 on Top
+    @(114.5000 mm, 67.5000 mm): Pad 1 [VDDIN] of L1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5000 mm, 60.9400 mm): Track [VDDIN] on Top, length 4.6556 mm
+    @(122.5000 mm, 66.0000 mm): Pad 1 [VDDIN] of C2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(127.0000 mm, 62.6000 mm): Track [VDDIN] on Top, length 2.1100 mm
+    @(128.0200 mm, 62.6000 mm): Pad 1 [VDDIN] of R2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.0000 mm, 61.1900 mm): Track [Net-(U2-FB)] on Top, length 2.9930 mm
+    @(123.5000 mm, 59.6200 mm): Pad 1 [Net-(U2-FB)] of R6 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(123.5000 mm, 59.6200 mm): Pad 1 [Net-(U2-FB)] of R6 on Top
+    @(126.5000 mm, 58.5200 mm): Track [Net-(U2-FB)] on Top, length 2.2272 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(122.5000 mm, 61.1885 mm): Pad 1 [unconnected-(U2-NC-Pad1)] of U2 on Top
+    @(108.0000 mm, 61.0000 mm): Track [unconnected-(U2-NC-Pad1)] on Top, length 3.0000 mm
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.0000 mm, 61.0000 mm): Pad 1 [Net-(D2-A)] of R1 on Top
+    @(114.5000 mm, 61.5000 mm): Pad 2 [Net-(D2-A)] of L1 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(114.5000 mm, 61.5000 mm): Pad 2 [Net-(D2-A)] of L1 on Top
+    @(120.5000 mm, 61.1885 mm): Pad 5 [Net-(D2-A)] of U2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.5000 mm, 61.1885 mm): Pad 5 [Net-(D2-A)] of U2 on Top
+    @(121.0000 mm, 61.1885 mm): Pad 4 [Net-(D2-A)] of U2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(120.5000 mm, 61.1885 mm): Pad 5 [Net-(D2-A)] of U2 on Top
+    @(120.1500 mm, 58.4800 mm): Pad 2 [Net-(D2-A)] of D2 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(108.0000 mm, 66.9250 mm): Pad 2 [Net-(C10-Pad1)] of R1 on Top
+    @(108.9800 mm, 68.5000 mm): Pad 1 [Net-(C10-Pad1)] of C10 on Top
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(125.5200 mm, 59.5000 mm): Pad 1 [Net-(R4-Pad2)] of R5 on Top
+    @(126.5000 mm, 59.4800 mm): Pad 2 [Net-(R4-Pad2)] of R4 on Top
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

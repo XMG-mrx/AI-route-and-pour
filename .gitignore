@@ -1,0 +1,18 @@
+# Python / 虚拟环境
+.venv/
+__pycache__/
+*.pyc
+
+# 运行状态（不入库）
+openclaw-workspace-state.json
+~*.lck
+*.bak
+
+# KiCad 临时文件
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+
+# 系统
+Thumbs.db
+.DS_Store

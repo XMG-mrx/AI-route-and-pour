@@ -1,0 +1,10 @@
+{
+  "version": "07",
+  "date": "2026-08-11",
+  "zones": 3,
+  "tracks": 8,
+  "vias": 0,
+  "file_size": 97845,
+  "split_x": 113.75,
+  "source": "Aug 7 _route_pure2.py adapted for KiCad v10"
+}

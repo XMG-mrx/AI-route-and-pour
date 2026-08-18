@@ -1,0 +1,10 @@
+C:\Users\runxun.ma\AppData\Roaming\npm\node_modules\openclaw\skills\draw-pcb\scripts\vendor\KiCadRoutingTools\rust_router\target\release\deps\autocfg-141a0d50bd5f10ae.d: C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs
+
+C:\Users\runxun.ma\AppData\Roaming\npm\node_modules\openclaw\skills\draw-pcb\scripts\vendor\KiCadRoutingTools\rust_router\target\release\deps\libautocfg-141a0d50bd5f10ae.rlib: C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs
+
+C:\Users\runxun.ma\AppData\Roaming\npm\node_modules\openclaw\skills\draw-pcb\scripts\vendor\KiCadRoutingTools\rust_router\target\release\deps\libautocfg-141a0d50bd5f10ae.rmeta: C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs
+
+C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\lib.rs:
+C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\error.rs:
+C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\rustc.rs:
+C:\Users\runxun.ma\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\autocfg-1.5.0\src\version.rs:

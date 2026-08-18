@@ -1,0 +1,651 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-08-18T09:32:01",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.0.5",
+    "schematic_parity": [],
+    "source": "S23XP_Hyd_Boost.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "填充区[VDD_BOOST]在 Top 上, 优先级 10",
+                    "pos": {
+                        "x": 101.104002,
+                        "y": 59.509783
+                    },
+                    "uuid": "a704d288-f143-4556-9757-f4e35b50109d"
+                },
+                {
+                    "description": "Top 上 D1 的焊盘 1 [VDD_BOOST]",
+                    "pos": {
+                        "x": 101.0,
+                        "y": 63.2
+                    },
+                    "uuid": "8781723a-5460-4501-8111-5b97eac7da38"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "填充区[VDD_BOOST]在 Top 上, 优先级 10",
+                    "pos": {
+                        "x": 101.104002,
+                        "y": 59.509783
+                    },
+                    "uuid": "a704d288-f143-4556-9757-f4e35b50109d"
+                },
+                {
+                    "description": "Top 上 C5 的焊盘 1 [VDD_BOOST]",
+                    "pos": {
+                        "x": 125.48,
+                        "y": 58.5
+                    },
+                    "uuid": "f46b6b29-f1a2-46a5-90b1-51e22522afe9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R4 的焊盘 1 [VDD_BOOST]",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 58.52
+                    },
+                    "uuid": "eee57838-5d6a-4979-b06d-712327f7108c"
+                },
+                {
+                    "description": "Top 上 C5 的焊盘 1 [VDD_BOOST]",
+                    "pos": {
+                        "x": 125.48,
+                        "y": 58.5
+                    },
+                    "uuid": "f46b6b29-f1a2-46a5-90b1-51e22522afe9"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R7 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 104.5,
+                        "y": 56.5
+                    },
+                    "uuid": "341ce61b-d90d-4d17-beed-18e06291c74b"
+                },
+                {
+                    "description": "Top 上 R8 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 102.0,
+                        "y": 56.5
+                    },
+                    "uuid": "6ab1f278-8027-4641-a081-da2441d4fa58"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R7 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 104.5,
+                        "y": 56.5
+                    },
+                    "uuid": "341ce61b-d90d-4d17-beed-18e06291c74b"
+                },
+                {
+                    "description": "Top 上 C1 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 65.0
+                    },
+                    "uuid": "3982ca1e-8635-4993-80e6-579e8b768018"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C1 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 65.0
+                    },
+                    "uuid": "3982ca1e-8635-4993-80e6-579e8b768018"
+                },
+                {
+                    "description": "Top 上 C3 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 103.0,
+                        "y": 65.35
+                    },
+                    "uuid": "722ca810-4af1-4173-a25f-aebbeabc69f3"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C11 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 56.5
+                    },
+                    "uuid": "9a9f7229-7863-41dc-91fe-7a0006d91d53"
+                },
+                {
+                    "description": "Top 上 R7 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 104.5,
+                        "y": 56.5
+                    },
+                    "uuid": "341ce61b-d90d-4d17-beed-18e06291c74b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C10 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 108.98,
+                        "y": 68.75
+                    },
+                    "uuid": "77f8b731-2c96-4f23-9c83-64abe15508c5"
+                },
+                {
+                    "description": "Top 上 C1 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 65.0
+                    },
+                    "uuid": "3982ca1e-8635-4993-80e6-579e8b768018"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C6 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 56.5
+                    },
+                    "uuid": "845e77c9-86a0-43ac-8b83-eec84ba1cf3c"
+                },
+                {
+                    "description": "Top 上 C11 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 107.0,
+                        "y": 56.5
+                    },
+                    "uuid": "9a9f7229-7863-41dc-91fe-7a0006d91d53"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C9 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 56.5
+                    },
+                    "uuid": "d6998883-9358-429f-9115-2bf3e10a3be0"
+                },
+                {
+                    "description": "Top 上 C6 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 109.0,
+                        "y": 56.5
+                    },
+                    "uuid": "845e77c9-86a0-43ac-8b83-eec84ba1cf3c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C9 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 111.0,
+                        "y": 56.5
+                    },
+                    "uuid": "d6998883-9358-429f-9115-2bf3e10a3be0"
+                },
+                {
+                    "description": "Top 上 C7 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 56.6
+                    },
+                    "uuid": "2a67b68e-0303-438b-86ef-2b6e4ed79f56"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C8 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 56.5
+                    },
+                    "uuid": "5580f4a3-0edf-454a-9224-d663667a7c29"
+                },
+                {
+                    "description": "Top 上 C7 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 113.0,
+                        "y": 56.6
+                    },
+                    "uuid": "2a67b68e-0303-438b-86ef-2b6e4ed79f56"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 U2 的焊盘 11 [GNDREF]",
+                    "pos": {
+                        "x": 121.5,
+                        "y": 62.6
+                    },
+                    "uuid": "f6336ecd-dbd6-4f38-9179-883961b1055d"
+                },
+                {
+                    "description": "Top 上 C2 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 122.5,
+                        "y": 67.9
+                    },
+                    "uuid": "cbd831ae-e4a7-4867-b71a-2b397315260f"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R6 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 58.6
+                    },
+                    "uuid": "76c0b566-f93f-4488-b27c-1382580e31f2"
+                },
+                {
+                    "description": "Top 上 C8 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 56.5
+                    },
+                    "uuid": "5580f4a3-0edf-454a-9224-d663667a7c29"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C4 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 60.94
+                    },
+                    "uuid": "84d29b85-a97d-4ca0-ab2e-b514264ee095"
+                },
+                {
+                    "description": "Top 上 R6 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 58.6
+                    },
+                    "uuid": "76c0b566-f93f-4488-b27c-1382580e31f2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C4 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 60.94
+                    },
+                    "uuid": "84d29b85-a97d-4ca0-ab2e-b514264ee095"
+                },
+                {
+                    "description": "Top 上 U2 的焊盘 11 [GNDREF]",
+                    "pos": {
+                        "x": 121.5,
+                        "y": 62.6
+                    },
+                    "uuid": "f6336ecd-dbd6-4f38-9179-883961b1055d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R3 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 60.49
+                    },
+                    "uuid": "99b7a28c-bd3e-43bb-8a73-a66d7b1e10d5"
+                },
+                {
+                    "description": "Top 上 C4 的焊盘 2 [GNDREF]",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 60.94
+                    },
+                    "uuid": "84d29b85-a97d-4ca0-ab2e-b514264ee095"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C4 的焊盘 1 [Net-(U2-EN)]",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 62.49
+                    },
+                    "uuid": "e03cef66-ccf5-4149-9919-d400469d2e97"
+                },
+                {
+                    "description": "Top 上 R2 的焊盘 2 [Net-(U2-EN)]",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 62.6
+                    },
+                    "uuid": "1a317875-f1bf-4213-890d-6c4cd3ec8b8e"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 C4 的焊盘 1 [Net-(U2-EN)]",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 62.49
+                    },
+                    "uuid": "e03cef66-ccf5-4149-9919-d400469d2e97"
+                },
+                {
+                    "description": "Top 上 U2 的焊盘 9 [Net-(U2-EN)]",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 64.0115
+                    },
+                    "uuid": "fa22cb20-e6c3-4dcc-af17-adfd5ac6afbe"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R2 的焊盘 2 [Net-(U2-EN)]",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 62.6
+                    },
+                    "uuid": "1a317875-f1bf-4213-890d-6c4cd3ec8b8e"
+                },
+                {
+                    "description": "Top 上 R3 的焊盘 1 [Net-(U2-EN)]",
+                    "pos": {
+                        "x": 127.0,
+                        "y": 61.51
+                    },
+                    "uuid": "280ac086-5af0-482c-887c-b75fbd4f36c2"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "填充区[VDDIN]在 Top 上, 优先级 20",
+                    "pos": {
+                        "x": 100.200876,
+                        "y": 66.537447
+                    },
+                    "uuid": "3ec85b1e-1b2f-464a-a9ac-af3b557edcd6"
+                },
+                {
+                    "description": "填充区[VDDIN]在 Top 上, 优先级 20",
+                    "pos": {
+                        "x": 100.200876,
+                        "y": 66.537447
+                    },
+                    "uuid": "3ec85b1e-1b2f-464a-a9ac-af3b557edcd6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R6 的焊盘 1 [Net-(U2-FB)]",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 59.62
+                    },
+                    "uuid": "f202625e-61d5-4095-babb-3491fdf72d4f"
+                },
+                {
+                    "description": "Top 上 R5 的焊盘 2 [Net-(U2-FB)]",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 59.5
+                    },
+                    "uuid": "c6f9b730-58fd-4046-8415-d5ca1db8c96c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R6 的焊盘 1 [Net-(U2-FB)]",
+                    "pos": {
+                        "x": 123.5,
+                        "y": 59.62
+                    },
+                    "uuid": "f202625e-61d5-4095-babb-3491fdf72d4f"
+                },
+                {
+                    "description": "Top 上 U2 的焊盘 2 [Net-(U2-FB)]",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 61.1885
+                    },
+                    "uuid": "6abfffcb-6ee7-4e50-97a4-5bfd08e6dad8"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R5 的焊盘 2 [Net-(U2-FB)]",
+                    "pos": {
+                        "x": 124.5,
+                        "y": 59.5
+                    },
+                    "uuid": "c6f9b730-58fd-4046-8415-d5ca1db8c96c"
+                },
+                {
+                    "description": "Top 上 C5 的焊盘 2 [Net-(U2-FB)]",
+                    "pos": {
+                        "x": 124.52,
+                        "y": 58.5
+                    },
+                    "uuid": "6a444231-1fc3-45b0-bb37-36b417d23b1b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R1 的焊盘 2 [Net-(C10-Pad1)]",
+                    "pos": {
+                        "x": 108.0,
+                        "y": 66.925
+                    },
+                    "uuid": "eda2e175-8c40-4d29-b836-90d22eec5284"
+                },
+                {
+                    "description": "Top 上 C10 的焊盘 1 [Net-(C10-Pad1)]",
+                    "pos": {
+                        "x": 108.02,
+                        "y": 68.75
+                    },
+                    "uuid": "60f1b0ed-8be1-467b-a3d3-d026c5da4cae"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Top 上 R5 的焊盘 1 [Net-(R4-Pad2)]",
+                    "pos": {
+                        "x": 125.52,
+                        "y": 59.5
+                    },
+                    "uuid": "08b98a01-5256-4dd4-8bd1-cacb6ff3b6cf"
+                },
+                {
+                    "description": "Top 上 R4 的焊盘 2 [Net-(R4-Pad2)]",
+                    "pos": {
+                        "x": 126.5,
+                        "y": 59.48
+                    },
+                    "uuid": "cf523407-3823-4e94-ba8c-e43035fd6863"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "封装 'DFN-10_L3.0-W3.0-P0.50-BL-EP' 与库 'Boost' 中的副本不匹配",
+            "items": [
+                {
+                    "description": "封装 U2",
+                    "pos": {
+                        "x": 121.5,
+                        "y": 62.6
+                    },
+                    "uuid": "622282ed-bba6-46a7-bfdd-47583d12f157"
+                }
+            ],
+            "severity": "warning",
+            "type": "lib_footprint_mismatch"
+        }
+    ]
+}

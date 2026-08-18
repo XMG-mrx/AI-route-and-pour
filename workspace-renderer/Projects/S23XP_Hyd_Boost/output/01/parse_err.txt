@@ -1,0 +1,26 @@
+File loaded: 90909 bytes
+Footprints found: 23
+  FP C11: pos=(107.0,57.45) rot=90.0
+  FP R3: pos=(127.0,61.0) rot=90.0
+  FP R2: pos=(127.51,62.6) rot=180.0
+  FP C6: pos=(109.0,57.45) rot=90.0
+  FP C4: pos=(125.5,61.715) rot=90.0
+  FP C5: pos=(125.0,58.5) rot=180.0
+  FP C7: pos=(113.0,57.55) rot=90.0
+  FP R6: pos=(123.5,59.11) rot=90.0
+  FP U2: pos=(121.5,62.6) rot=180.0
+  FP R1: pos=(108.0,63.9625) rot=-90.0
+  FP C8: pos=(115.0,57.275) rot=90.0
+  FP C1: pos=(105.0,65.95) rot=90.0
+  FP C2: pos=(122.5,66.95) rot=-90.0
+  FP D1: pos=(101.0,64.85) rot=-90.0
+  FP R7: pos=(104.5,57.9625) rot=90.0
+  FP C3: pos=(103.0,66.125) rot=90.0
+  FP L1: pos=(114.5,64.5) rot=90.0
+  FP D2: pos=(118.5,58.48) rot=0
+  FP R5: pos=(125.01,59.5) rot=180.0
+  FP R8: pos=(102.0,57.9625) rot=90.0
+  FP R4: pos=(126.5,59.0) rot=-90.0
+  FP C9: pos=(111.0,57.45) rot=90.0
+  FP C10: pos=(108.5,68.75) rot=0
+Total pads found: 0
